@@ -1,11 +1,4 @@
--- ============================================================================
--- StadiumFlow: Mega-Event Logistics & Ticketing System (Group G-19)
--- Phase 7: Queries, Views, and Indexes (PostgreSQL)
--- Members: Dua Gilani (BCSF25 M055), Taha Bilal (BCSF25 M001)
--- Repository: github.com/bcsf25m055/Database-Project
--- ============================================================================
 
--- ----------------------------------------------------------------------------
 -- SECTION 1: MULTI-TABLE JOINS (Q1 - Q5)
 -- ----------------------------------------------------------------------------
 
