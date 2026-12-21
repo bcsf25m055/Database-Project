@@ -1,8 +1,8 @@
--- ============================================================================
+
 -- StadiumFlow: Mega-Event Logistics & Ticketing System (Group G-19)
 -- Phase 6: Complete PostgreSQL DDL Script
 -- Members: Dua Gillani (BCSF25M055), Taha Bilal (BCSF25M001)
--- ============================================================================
+
 
 DROP TABLE IF EXISTS Ticket CASCADE;
 DROP TABLE IF EXISTS Bus_Assignment CASCADE;
